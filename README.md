@@ -28,7 +28,7 @@ npm run dev        # http://localhost:3000
 - Category filter with "All" option; pagination resets on change
 - Debounced (400 ms) search; pagination resets on new query
 - URL-based filters (`?q=`, `?category=`, `?page=`) with shareable links and browser history support
-- Product detail page (`/products/[id]`) with gallery, price, rating, brand, stock
+- Product detail page (`/products/[id]`) with an animated image slideshow, price, rating, brand, stock
 - Loading skeletons, error state with retry, empty state, 404 for invalid product IDs
 - Fully responsive (mobile to desktop)
 
